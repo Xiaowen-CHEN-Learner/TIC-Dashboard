@@ -10,15 +10,60 @@
   },
 
   "news": [
+    {"id": "2026-12-02-kiwa-csa", "date": "2026-12-02", "company": "industry", "type": "deal",
+     "headline": "Kiwa completes €1.3bn purchase of CSA’s testing and certification business",
+     "summary": "Kiwa announced that the deal closed on 30 November. It adds 20 laboratories in 12 countries and expands Kiwa’s North American product certification business. The Canadian Standards Association continues its standards development work separately.",
+     "sources": ["kiwa_csa_close", "kiwa_csa_agree"]},
+
+    {"id": "2026-12-01-sgs-batteries", "date": "2026-12-01", "company": "sgs", "type": "industry",
+     "headline": "SGS flags revised US safety requirements for products with button batteries",
+     "summary": "A US Consumer Product Safety Commission rule would adopt the 2026 edition of UL 4200A for products made after the rule takes effect. The effective date is 13 February 2027 unless the agency receives a significant adverse comment by 18 December 2026.",
+     "sources": ["cpsc_battery_rule", "sgs_battery_rule"]},
+
+    {"id": "2026-11-30-erf-buyback", "date": "2026-11-30", "company": "erf", "type": "strategy",
+     "headline": "Eurofins reports 60,000 shares repurchased in one week",
+     "summary": "Eurofins reported an average purchase price of €85.7809 per share across the Paris and Cboe Europe venues from 23 to 27 November.",
+     "sources": ["erf_buyback_nov27"]},
+
+    {"id": "2026-11-25-itrk-scheme", "date": "2026-11-25", "company": "itrk", "type": "deal",
+     "headline": "Intertek and Bidco now expect the EQT deal to close in Q1 2027",
+     "summary": "The parties said they had secured most regulatory approvals. Remaining clearances are still needed for the £60-per-share offer. The previous timetable also allowed for completion in late 2026.",
+     "sources": ["itrk_scheme_nov25", "itrk_offer"]},
+
+    {"id": "2026-11-25-bv-advent", "date": "2026-11-25", "company": "bvi", "type": "deal",
+     "headline": "Bureau Veritas says it is not in talks with Advent",
+     "summary": "Responding to reports about a possible transaction, Bureau Veritas said it was not discussing a deal with the private equity firm.",
+     "sources": ["bv_advent_nov25"]},
+
+    {"id": "2026-11-23-bv-topo", "date": "2026-11-23", "company": "bvi", "type": "deal",
+     "headline": "Bureau Veritas buys Hong Kong supply chain software company Topo Solutions",
+     "summary": "Topo connects retailers with factories and suppliers to track sourcing, quality and compliance. Bureau Veritas said the business generated about €3m in 2025 revenue.",
+     "sources": ["bv_topo"]},
+
     {"id": "2026-11-23-alq-h1", "date": "2026-11-23", "company": "alq", "type": "result",
      "headline": "ALS half-year underlying profit up 24%; Life Sciences outlook cut and shares fall about 12%",
-     "summary": "For the six months to 30 September 2026, revenue was A$1,715m, up 3.4% reported and 10.2% organically. Underlying EBIT rose 18.6% to A$332.7m, a 19.4% margin, and underlying net profit rose 23.6% to A$214.6m. Commodities grew 24.5% organically; Life Sciences grew 1.8% and its underlying EBIT fell 12.6%. The interim dividend is 23.3 cents, payable on 21 December. The FY27 group growth outlook was raised and the Life Sciences outlook cut to about 3%. The shares fell about 12% on the day; press reports give falls of 11% to 13% at different times.",
-     "sources": ["als_h1_27_rtt", "als_h1_27_inv", "als_h1_27_kal", "als_h1_27_tip", "als_h1_27_gf", "als_h1_27_sk"]},
+     "summary": "For the six months to 30 September 2026, revenue was A$1,715.2m, up 3.4% reported and 10.2% organically. Underlying EBIT rose 18.6% to A$332.7m, a 19.4% margin, and underlying net profit rose 23.6% to A$214.6m. Commodities grew 24.5% organically; Life Sciences grew 1.8% and its underlying EBIT fell 12.6%. The interim dividend is 23.3 cents, payable on 21 December. The FY27 group growth outlook was raised and the Life Sciences outlook cut to about 3%. The shares fell about 12% on the day; press reports give falls of 11% to 13% at different times.",
+     "sources": ["als_h1_27_asx", "als_h1_27_release", "als_h1_27_rtt", "als_h1_27_inv", "als_h1_27_kal", "als_h1_27_tip", "als_h1_27_gf", "als_h1_27_sk"]},
 
     {"id": "2026-11-18-sgs-2030", "date": "2026-11-18", "company": "sgs", "type": "strategy",
      "headline": "SGS sets Strategy 2030 targets at its Capital Markets Event in Berlin",
      "summary": "SGS targets organic sales growth of 5% to 7% a year through 2030, a further 1% to 2% a year from acquisitions, an adjusted operating income margin of at least 17% by 2030 and cash conversion above 50%. It aims for at least CHF 750m of Digital Trust revenue and about CHF 1.5bn of sustainability revenue by 2030. The company says Strategy 27 was delivered a year ahead of plan.",
      "sources": ["sgs_cme", "sgs_cme_inv", "sgs_cme_tv"]},
+
+    {"id": "2026-11-12-tic-nv5-twins", "date": "2026-11-12", "company": "tic", "type": "strategy",
+     "headline": "NV5 shows how an energy customer uses digital twins to plan inspections",
+     "summary": "The TIC Solutions subsidiary described a project that links inspection records and engineering data to 3D models of refining and production facilities. Teams can use the models to plan maintenance and review site conditions remotely.",
+     "sources": ["tic_nv5_twins"]},
+
+    {"id": "2026-11-11-uls-div", "date": "2026-11-11", "company": "uls", "type": "strategy",
+     "headline": "UL Solutions declares a $0.145 quarterly dividend",
+     "summary": "The dividend on Class A and Class B shares is payable on 10 December to shareholders of record on 30 November.",
+     "sources": ["uls_nov_div"]},
+
+    {"id": "2026-11-10-sgs-deibel", "date": "2026-11-10", "company": "sgs", "type": "deal",
+     "headline": "SGS agrees to buy Deibel Laboratories",
+     "summary": "SGS said the acquisition would expand its North American food testing network to 23 sites. It expects to close in early 2027, subject to regulatory approval and other conditions.",
+     "sources": ["sgs_deibel"]},
 
     {"id": "2026-11-05-tic-q3", "date": "2026-11-05", "company": "tic", "type": "result",
      "headline": "TIC Solutions Q3: revenue $639.6m, organic growth 8.4%, revenue outlook raised",
@@ -52,7 +97,7 @@
 
     {"id": "2026-10-21-erf-9m", "date": "2026-10-21", "company": "erf", "type": "result",
      "headline": "Eurofins nine-month revenues €5,614m; organic growth improves to 3.5% in Q3",
-     "summary": "Revenues rose 3.7% as reported and 3.0% organically over nine months. Organic growth rose each quarter: 2.5%, 3.0%, then 3.5%. Press coverage reports that the company now expects 2026 organic growth below its mid-single-digit objective, while keeping its margin and cash objectives.",
+     "summary": "Revenues rose 3.7% as reported and 3.0% organically over nine months. Organic growth rose each quarter: 2.5%, 3.0%, then 3.5%. Eurofins now expects 2026 organic growth below its mid-single-digit objective, while keeping its margin and cash objectives.",
      "sources": ["erf_9m_26", "erf_9m_26_ii"]},
 
     {"id": "2026-10-02-sgs-prescient", "date": "2026-10-02", "company": "sgs", "type": "deal",
@@ -232,10 +277,10 @@
        "FY27 group organic growth outlook raised to high single digits, with margin expansion.",
        "Minerals grew 30.4% organically in the half with a 34.7% EBIT margin; the FY27 Minerals outlook is about 20% organic growth plus about 3% from acquisitions.",
        "Life Sciences grew 1.8% organically and its underlying EBIT fell 12.6%; the FY27 outlook for the division is cut to about 3%.",
-       "Net underlying interest cost of A$68m to A$70m expected for FY27; leverage of 1.5x sits below the 1.7x to 2.3x target range."
+       "The results presentation puts FY27 net underlying interest expense at about A$70m. September leverage was 1.5x against the company’s 1.7x to 2.3x target."
      ],
      "links": ["als_h1_27_call", "als_h1_27_gf"],
-     "sources": ["als_h1_27_gf", "als_h1_27_inv", "als_h1_27_kal"]},
+     "sources": ["als_h1_27_release", "als_h1_27_pres", "als_h1_27_gf", "als_h1_27_inv", "als_h1_27_kal"]},
 
 
     {"company": "tic", "event": "Q3 2026 earnings call", "date": "2026-11-05", "time": "8:30 a.m. ET",
@@ -263,7 +308,7 @@
        "Q3 revenue £941.8m, up 8.1% at actual rates and 7.0% at constant currency.",
        "Nine-month like-for-like growth of 5.4%; acquisitions added 1.0 point.",
        "For 2026 the call summary reports mid-single-digit like-for-like growth expected in Consumer Products, Health and Safety, and Industry and Infrastructure, high single-digit in Corporate Assurance, and a stable World of Energy.",
-       "The EQT takeover is expected to complete in Q4 2026 or Q1 2027."
+       "At the October update, Intertek expected the takeover to close in Q4 2026 or Q1 2027."
      ],
      "links": ["itrk_q3_26_quartr", "itrk_q3_26"],
      "sources": ["itrk_q3_26", "itrk_q3_26_an", "itrk_q3_26_quartr"]},
@@ -292,7 +337,7 @@
      "points": [
        "Organic growth improved each quarter: 2.5%, 3.0%, then 3.5%.",
        "Nine-month revenues of €5,614m, up 3.7% as reported.",
-       "Press coverage reports 2026 organic growth is now expected below the mid-single-digit objective; margin and cash objectives are kept.",
+       "Eurofins expects 2026 organic growth to come in below the mid-single-digit objective; margin and cash objectives are kept.",
        "No transcript of this update was found; the half-year call summary is linked under earlier calls."
      ],
      "links": ["erf_9m_26"],
@@ -313,14 +358,22 @@
   ],
 
   "calendar": [
+    {"date": "2026-12-10", "company": "uls", "kind": "other", "event": "Quarterly dividend payment", "src": "uls_nov_div"},
+    {"date": "2026-12-21", "company": "alq", "kind": "other", "event": "Interim FY27 dividend payment", "src": "als_h1_27_asx"},
+    {"date": "2027-01-28", "company": "erf", "kind": "earnings", "event": "Preliminary unaudited FY2026 results, before market open", "src": "erf_calendar"},
     {"date": "2027-02-11", "company": "sgs", "kind": "earnings", "event": "Full-year 2026 results", "src": "sgs_ir"},
+    {"date": "2027-02-25", "company": "bvi", "kind": "earnings", "event": "FY2026 results, before market open", "src": "bv_calendar"},
     {"date": "2027-03-24", "company": "sgs", "kind": "other", "event": "Annual General Meeting", "src": "sgs_ir"},
+    {"date": "2027-04-22", "company": "bvi", "kind": "earnings", "event": "Q1 2027 revenue, before market open", "src": "bv_calendar"},
     {"date": "2027-04-23", "company": "sgs", "kind": "earnings", "event": "First-quarter 2027 sales update", "src": "sgs_ir"},
     {"date": "2027-05-17", "company": "alq", "kind": "earnings", "event": "FY27 full-year results", "src": "als_ar26"},
-    {"date": "2027-07-23", "company": "sgs", "kind": "earnings", "event": "Half-year 2027 results", "src": "sgs_ir"}
+    {"date": "2027-07-23", "company": "sgs", "kind": "earnings", "event": "Half-year 2027 results", "src": "sgs_ir"},
+    {"date": "2027-07-27", "company": "bvi", "kind": "earnings", "event": "H1 2027 results, before market open", "src": "bv_calendar"},
+    {"date": "2027-10-21", "company": "bvi", "kind": "earnings", "event": "Q3 2027 revenue, before market open", "src": "bv_calendar"}
   ],
   "calendar_windows": [
-    {"window": "Q4 2026 to Q1 2027", "company": "itrk", "kind": "other", "event": "Expected completion of the EQT takeover, subject to regulatory approvals; delisting follows", "src": "itrk_q3_26"}
+    {"window": "Q1 2027", "company": "itrk", "kind": "other", "event": "Expected closing of the EQT acquisition, subject to the remaining approvals", "src": "itrk_scheme_nov25"},
+    {"window": "Early 2027", "company": "sgs", "kind": "other", "event": "Expected closing of the Deibel acquisition, subject to regulatory approval and other conditions", "src": "sgs_deibel"}
   ],
-  "calendar_note": "No confirmed date was found for the next results of UL Solutions, Bureau Veritas, Intertek, Eurofins or TIC Solutions. Check each investor relations page; dates are not estimated here."
+  "calendar_note": "The companies have announced the dates shown. UL Solutions, Intertek and TIC Solutions have yet to confirm their next results dates in the sources reviewed."
 }

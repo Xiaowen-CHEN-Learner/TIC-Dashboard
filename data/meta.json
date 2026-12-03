@@ -1,7 +1,7 @@
 {
   "title": "TIC Industry Dashboard",
   "subtitle": "Testing, inspection and certification: listed-company news, financials and share-price indexes",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-02",
   "banner": {
     "_readme": "The banner on every screen. The middle sentence is chosen by how much a person has signed off: none, part or all. tools/render.py fills the {slots}.",
     "intro": "Compiled by an AI assistant from public sources on {as_of}.",
@@ -32,7 +32,6 @@
   ],
 
   "known_gaps": [
-    "ALS half-year FY27 figures (released 23 November 2026) come from press coverage only. Replace them with the ASX release and Appendix 4D.",
     "SGS: net debt was not found for the end of 2025 or 2021, nor leverage for 2025, 2022 or 2021. Sales by business line were not captured. FY2024 and FY2025 profit attributable come from secondary sources. Nine-month 2026 sales are added up here, because the update gives the quarter only.",
     "UL Solutions: growth for FY2021 and organic growth before FY2024 were not found. Debt, cash and regular dividends before FY2024 were mostly not captured. The first-quarter 2026 release was not captured; Q1 revenue is derived.",
     "Bureau Veritas: annual figures come from the company's key-figures web page, not the Universal Registration Document. Nine-month 2026 revenue is on a new basis and does not equal H1 plus Q3.",
@@ -40,8 +39,8 @@
     "Eurofins: FY2025 figures are preliminary and unaudited. Group organic growth for FY2024 was not captured. FY2021 to FY2023 organic growth is for the core business only.",
     "TIC Solutions: only three years are shown, because figures before 2023 were not found. 2023 and part of 2024 belong to the Predecessor, and NV5 joins from 4 August 2025, so year-on-year growth is not like-for-like. Operating cash flow for 2023 and 2024 was not captured.",
     "ALS: FY22 return on capital employed was not found. FY22 revenue and profit are on a continuing-operations basis, while its growth rates are as first reported, before Asset Care was taken out.",
-    "Next results dates were found only for SGS and ALS.",
-    "Share prices and market caps come from market-data sites, not from the exchanges. UL Solutions month-end prices before November 2025 and TIC Solutions market caps before October 2026 were not captured; the TIC stock price screen says how the indexes handle this.",
+    "The next results dates for UL Solutions, Intertek and TIC Solutions remain unconfirmed.",
+    "Share prices and market caps come from data providers. TIC Solutions market caps before October 2026 were not captured. The stock price screen explains how its earlier weights are calculated.",
     "Valuation multiples and analyst consensus are out of scope for this version."
   ]
 }

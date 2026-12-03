@@ -25,7 +25,7 @@ Do this once the month is complete. A part-month price never goes in.
 
 1. **Open each price source** listed under Price and market-cap sources on the TIC stock price screen. Read the month-end adjusted close for each share.
 2. **Replace each share's `adj` list** in `data/prices.json` with the series as the page shows it now, up to the new month end. Do not just add the new month: after a dividend the source restates every earlier adjusted price, so prices from two readings do not belong in one list.
-3. **UL Solutions** is the exception. Its price page shows about a year of daily prices, so earlier months are held in `ret` as published monthly returns. Extend `ret` so that it reaches the first month of the new `adj` list.
+3. **UL Solutions** uses Yahoo Finance daily history from its April 2024 listing. Extend the source URL’s exclusive `period2` to the day after the new month end, then select the last trading session in each month in New York time. Read adjusted close for the series and raw close for `last_close`.
 4. **Set `last`, `last_date` and `read_on`**, and each share's `last_close`, the unadjusted close on the last trading day.
 5. **After a year end,** add the year-end US dollar market cap for each share to `market_caps`.
 6. **Rewrite the first line of `limits`**, which names the last month and anything notable that happened after it.

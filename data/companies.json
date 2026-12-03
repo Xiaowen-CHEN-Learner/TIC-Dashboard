@@ -86,8 +86,8 @@
       "description": "Assurance, testing, inspection and certification group with five divisions: Consumer Products, Corporate Assurance, Health and Safety, Industry and Infrastructure, and World of Energy.",
       "status": {
         "label": "Agreed takeover",
-        "text": "EQT (through Isotope Bidco) is acquiring Intertek for £60.00 a share in cash; shareholders also kept the 107.7p final dividend for 2025. Shareholders approved the scheme on 6 August 2026 with 98.72% in favour. Completion is expected in Q4 2026 or Q1 2027, subject to remaining regulatory approvals, after which the shares are due to be delisted.",
-        "sources": ["itrk_offer", "itrk_votes", "itrk_q3_26", "itrk_votes_tip"]
+        "text": "EQT (through Isotope Bidco) is acquiring Intertek for £60.00 a share in cash; shareholders also kept the 107.7p final dividend for 2025. Shareholders approved the scheme on 6 August 2026 with 98.72% in favour. Completion is expected in Q1 2027, after most regulatory approvals had been obtained by 25 November. The shares are due to be delisted after completion.",
+        "sources": ["itrk_scheme_nov25", "itrk_offer", "itrk_votes", "itrk_q3_26", "itrk_votes_tip"]
       },
       "profit_measure": "Adjusted operating profit",
       "margin_measure": "Adjusted operating margin",
