@@ -1,5 +1,5 @@
 {
- "accessed": "2026-11-23",
+ "accessed": "2026-12-02",
  "kinds": {
   "filing": "Regulatory filing or regulated exchange announcement (SEC EDGAR, ASX, LSE RNS, SIX ad hoc, AMF / Euronext regulated release), including faithful copies on news wires",
   "company": "Company web page or press release outside a regulated results document",
@@ -784,30 +784,21 @@
    "publisher": "RTTNews",
    "date": "2026-11-23",
    "kind": "news",
-   "url": "https://www.rttnews.com/3716965/als-ltd-h1-profit-surges-lifts-fy27-organic-revenue-growth-view-but-stock-drops.aspx",
-   "reviewed_by": "Xavier Chen",
-   "reviewed_on": "2026-11-24",
-   "reviewed_sum": "08b4cbcd79fb"
+   "url": "https://www.rttnews.com/3716965/als-ltd-h1-profit-surges-lifts-fy27-organic-revenue-growth-view-but-stock-drops.aspx"
   },
   "als_h1_27_inv": {
    "title": "ALS H1 FY27 slides: Minerals margin hits decade high, stock falls 12%",
    "publisher": "Investing.com",
    "date": "2026-11-23",
    "kind": "news",
-   "url": "https://www.investing.com/news/company-news/als-h1-fy27-slides-minerals-margin-hits-decade-high-stock-falls-12-93CH-5044194",
-   "reviewed_by": "Xavier Chen",
-   "reviewed_on": "2026-11-24",
-   "reviewed_sum": "8a8064dd7fb0"
+   "url": "https://www.investing.com/news/company-news/als-h1-fy27-slides-minerals-margin-hits-decade-high-stock-falls-12-93CH-5044194"
   },
   "als_h1_27_gf": {
    "title": "ALS Ltd H1 2027 earnings call highlights",
    "publisher": "GuruFocus",
    "date": "2026-11-23",
    "kind": "transcript",
-   "url": "https://www.gurufocus.com/news/9214349/als-ltd-cpblf-h1-2027-earnings-call-highlights-record-halfyear-profit-as-minerals-surge-offsets-life-sciences-weakness",
-   "reviewed_by": "Xavier Chen",
-   "reviewed_on": "2026-11-24",
-   "reviewed_sum": "d189900afa89"
+   "url": "https://www.gurufocus.com/news/9214349/als-ltd-cpblf-h1-2027-earnings-call-highlights-record-halfyear-profit-as-minerals-surge-offsets-life-sciences-weakness"
   },
   "als_h1_27_call": {
    "title": "Earnings call transcript: ALS H1 2027",
@@ -824,20 +815,14 @@
    "publisher": "Kalkine",
    "date": "2026-11-23",
    "kind": "news",
-   "url": "https://kalkine.com.au/stock-analysis/industrials/underlying-ebit-up-186-shares-down-1098-als-asxalq-revises-its-life-sciences-outlook",
-   "reviewed_by": "Xavier Chen",
-   "reviewed_on": "2026-11-24",
-   "reviewed_sum": "025819791996"
+   "url": "https://kalkine.com.au/stock-analysis/industrials/underlying-ebit-up-186-shares-down-1098-als-asxalq-revises-its-life-sciences-outlook"
   },
   "als_h1_27_tip": {
    "title": "ALS reports 21.6% underlying EPS growth and 250-basis-point margin expansion",
    "publisher": "TipRanks",
    "date": "2026-11-23",
    "kind": "news",
-   "url": "https://www.tipranks.com/news/company-announcements/als-reports-21-6-underlying-eps-growth-and-250-basis-point-margin-expansion",
-   "reviewed_by": "Xavier Chen",
-   "reviewed_on": "2026-11-24",
-   "reviewed_sum": "c1e9ff4276d6"
+   "url": "https://www.tipranks.com/news/company-announcements/als-reports-21-6-underlying-eps-growth-and-250-basis-point-margin-expansion"
   },
   "als_h1_27_sk": {
    "title": "ALS Limited shares fall 12% on H1 results",
@@ -944,10 +929,7 @@
    "publisher": "ALS Limited via ASX",
    "date": "2025-11-18",
    "kind": "filing",
-   "url": "https://announcements.asx.com.au/asxpdf/20251118/pdf/06s3qy8vphhf3r.pdf",
-   "reviewed_by": "Xavier Chen",
-   "reviewed_on": "2026-11-24",
-   "reviewed_sum": "f8e021151557"
+   "url": "https://announcements.asx.com.au/asxpdf/20251118/pdf/06s3qy8vphhf3r.pdf"
   },
   "als_profile": {
    "title": "ALS Limited company profile",
@@ -1334,80 +1316,56 @@
    "publisher": "Digrin",
    "date": null,
    "kind": "aggregator",
-   "url": "https://www.digrin.com/stocks/detail/SGSN.SW/price",
-   "reviewed_by": "Xavier Chen",
-   "reviewed_on": "2026-11-24",
-   "reviewed_sum": "6c7957f130bc"
+   "url": "https://www.digrin.com/stocks/detail/SGSN.SW/price"
   },
   "px_bvi": {
    "title": "Bureau Veritas (BVI.PA) monthly price history, adjusted and unadjusted",
    "publisher": "Digrin",
    "date": null,
    "kind": "aggregator",
-   "url": "https://www.digrin.com/stocks/detail/BVI.PA/price",
-   "reviewed_by": "Xavier Chen",
-   "reviewed_on": "2026-11-24",
-   "reviewed_sum": "00995ea0d3b4"
+   "url": "https://www.digrin.com/stocks/detail/BVI.PA/price"
   },
   "px_itrk": {
    "title": "Intertek (ITRK.L) monthly price history, adjusted and unadjusted",
    "publisher": "Digrin",
    "date": null,
    "kind": "aggregator",
-   "url": "https://www.digrin.com/stocks/detail/ITRK.L/price",
-   "reviewed_by": "Xavier Chen",
-   "reviewed_on": "2026-11-24",
-   "reviewed_sum": "05c66deb7094"
+   "url": "https://www.digrin.com/stocks/detail/ITRK.L/price"
   },
   "px_erf": {
    "title": "Eurofins Scientific (ERF.PA) monthly price history, adjusted and unadjusted",
    "publisher": "Digrin",
    "date": null,
    "kind": "aggregator",
-   "url": "https://www.digrin.com/stocks/detail/ERF.PA/price",
-   "reviewed_by": "Xavier Chen",
-   "reviewed_on": "2026-11-24",
-   "reviewed_sum": "5cdd572c12d1"
+   "url": "https://www.digrin.com/stocks/detail/ERF.PA/price"
   },
   "px_alq": {
    "title": "ALS (ALQ.AX) monthly price history, adjusted and unadjusted",
    "publisher": "Digrin",
    "date": null,
    "kind": "aggregator",
-   "url": "https://www.digrin.com/stocks/detail/ALQ.AX/price",
-   "reviewed_by": "Xavier Chen",
-   "reviewed_on": "2026-11-24",
-   "reviewed_sum": "4d4d81ed2565"
+   "url": "https://www.digrin.com/stocks/detail/ALQ.AX/price"
   },
   "px_tic": {
    "title": "TIC Solutions (TIC) monthly price history, adjusted and unadjusted",
    "publisher": "Digrin",
    "date": null,
    "kind": "aggregator",
-   "url": "https://www.digrin.com/stocks/detail/TIC/price",
-   "reviewed_by": "Xavier Chen",
-   "reviewed_on": "2026-11-24",
-   "reviewed_sum": "d2e6f6497e2b"
+   "url": "https://www.digrin.com/stocks/detail/TIC/price"
   },
   "px_uls": {
    "title": "UL Solutions (ULS) daily historical prices with adjusted close",
    "publisher": "Quiver Quantitative",
    "date": null,
    "kind": "aggregator",
-   "url": "https://www.quiverquant.com/stock/ULS/historical-prices/",
-   "reviewed_by": "Xavier Chen",
-   "reviewed_on": "2026-11-24",
-   "reviewed_sum": "36c0cf75adfd"
+   "url": "https://www.quiverquant.com/stock/ULS/historical-prices/"
   },
   "px_uls_ret": {
    "title": "UL Solutions (ULS) monthly total returns",
    "publisher": "ChartRow",
    "date": null,
    "kind": "aggregator",
-   "url": "https://chartrow.com/quote/uls/monthly-returns",
-   "reviewed_by": "Xavier Chen",
-   "reviewed_on": "2026-11-24",
-   "reviewed_sum": "5eb2df3d85da"
+   "url": "https://chartrow.com/quote/uls/monthly-returns"
   },
   "mcap_sgs": {
    "title": "SGS market capitalisation at each year end, in US dollars",
@@ -1478,6 +1436,125 @@
    "reviewed_by": "Xavier Chen",
    "reviewed_on": "2026-11-24",
    "reviewed_sum": "77f0249f7545"
+  },
+  "kiwa_csa_close": {
+   "title": "Completion of the CSA testing and certification acquisition",
+   "publisher": "Kiwa",
+   "date": "2026-12-02",
+   "kind": "company",
+   "url": "https://www.kiwa.com/us/en-us/news/csa-group-joins-kiwa/"
+  },
+  "kiwa_csa_agree": {
+   "title": "Agreement to acquire the CSA testing, inspection and certification business",
+   "publisher": "Kiwa",
+   "date": "2026-08-28",
+   "kind": "company",
+   "url": "https://www.kiwa.com/us/en-us/news/csa-group-testing--certification-to-become-part-of-kiwa-group/"
+  },
+  "sgs_battery_rule": {
+   "title": "SGS bulletin on the revised US button battery standard",
+   "publisher": "SGS",
+   "date": "2026-12-01",
+   "kind": "company",
+   "url": "https://www.sgs.com/en/news/2026/12/safeguards-16326-us-cpsc-updates-button-cell-and-coin-battery-safety-standard"
+  },
+  "cpsc_battery_rule": {
+   "title": "Button cell and coin battery safety standard, direct final rule (2026-23435)",
+   "publisher": "US Consumer Product Safety Commission via Federal Register",
+   "date": "2026-11-18",
+   "kind": "filing",
+   "url": "https://www.federalregister.gov/documents/2026/11/18/2026-23435/safety-standard-for-button-cell-or-coin-batteries-and-consumer-products-containing-such-batteries"
+  },
+  "erf_buyback_nov27": {
+   "title": "Weekly share repurchases, 23 to 27 November 2026",
+   "publisher": "Eurofins Scientific via Business Wire",
+   "date": "2026-11-30",
+   "kind": "filing",
+   "url": "https://www.businesswire.com/news/home/20261130855013/en/"
+  },
+  "itrk_scheme_nov25": {
+   "title": "Interim update on conditions and scheme timetable",
+   "publisher": "Intertek and Isotope Bidco via the FCA National Storage Mechanism",
+   "date": "2026-11-25",
+   "kind": "filing",
+   "url": "https://data.fca.org.uk/artefacts/NSM/RNS/ffaf1ae5-9e40-443e-851d-ab933540f810.html"
+  },
+  "bv_advent_nov25": {
+   "title": "Statement about market rumours",
+   "publisher": "Bureau Veritas",
+   "date": "2026-11-25",
+   "kind": "company",
+   "url": "https://group.bureauveritas.com/newsroom/statement-bureau-veritas-about-market-rumours"
+  },
+  "bv_topo": {
+   "title": "Acquisition of Topo Solutions",
+   "publisher": "Bureau Veritas",
+   "date": "2026-11-23",
+   "kind": "company",
+   "url": "https://group.bureauveritas.com/newsroom/bureau-veritas-acquires-topo-solutions-enhance-its-ai-powered-supply-chain-intelligence"
+  },
+  "als_h1_27_asx": {
+   "title": "Appendix 4D and condensed interim financial report, six months ended 30 September 2026",
+   "publisher": "ALS Limited via ASX",
+   "date": "2026-11-23",
+   "kind": "filing",
+   "url": "https://announcements.asx.com.au/asxpdf/20261123/pdf/076xdspkgstppv.pdf"
+  },
+  "als_h1_27_release": {
+   "title": "H1 FY27 results announcement and outlook",
+   "publisher": "ALS Limited via ASX",
+   "date": "2026-11-23",
+   "kind": "filing",
+   "url": "https://announcements.asx.com.au/asxpdf/20261123/pdf/076xdxys3j4z5q.pdf"
+  },
+  "bv_calendar": {
+   "title": "Investor relations calendar, 2027 reporting dates",
+   "publisher": "Bureau Veritas",
+   "date": null,
+   "kind": "company",
+   "url": "https://group.bureauveritas.com/investors/stay-connected/agenda-contacts"
+  },
+  "erf_calendar": {
+   "title": "Investor relations, preliminary FY2026 results date",
+   "publisher": "Eurofins Scientific",
+   "date": null,
+   "kind": "company",
+   "url": "https://www.eurofins.com/en/investors/"
+  },
+  "sgs_deibel": {
+   "title": "Agreement to acquire Deibel Laboratories",
+   "publisher": "SGS",
+   "date": "2026-11-10",
+   "kind": "company",
+   "url": "https://www.sgs.com/en/news/2026/11/sgs-strengthens-food-testing-business-in-north-america-with-agreement-to-acquire-deibel-laboratories"
+  },
+  "uls_nov_div": {
+   "title": "Quarterly dividend declaration",
+   "publisher": "UL Solutions",
+   "date": "2026-11-11",
+   "kind": "company",
+   "url": "https://www.ul.com/news/ul-solutions-announces-quarterly-dividend-5"
+  },
+  "px_uls_daily": {
+   "title": "UL Solutions daily closes, adjusted closes and dividend events since listing",
+   "publisher": "Yahoo Finance",
+   "date": null,
+   "kind": "aggregator",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/ULS?period1=1711929600&period2=1796083200&interval=1d&events=div"
+  },
+  "als_h1_27_pres": {
+   "title": "H1 FY27 results presentation",
+   "publisher": "ALS Limited via ASX",
+   "date": "2026-11-23",
+   "kind": "filing",
+   "url": "https://announcements.asx.com.au/asxpdf/20261123/pdf/076xf036jbx6r7.pdf"
+  },
+  "tic_nv5_twins": {
+   "title": "Digital twins for turnarounds and inspections at energy facilities",
+   "publisher": "NV5 Geospatial, a TIC Solutions company",
+   "date": "2026-11-12",
+   "kind": "company",
+   "url": "https://www.nv5.com/news/oil-gas-facility-digital-twin/"
   }
  }
 }

@@ -6,7 +6,7 @@ The dashboard is a static site built from JSON files. Every figure carries a sou
 
 **Live site:** https://xiaowen-chen-learner.github.io/TIC-Dashboard/
 
-> **Status.** Compiled by an AI assistant (Claude) from public sources on 23 November 2026. On 24 November 2026 Xavier Chen signed off every sourced figure and every share-price source as checked against the original. The banner on each screen shows the current state: it drops to "partly checked" when figures are added or changed, until a person checks them. Company measures differ and are not like-for-like. This is not investment advice.
+> **Status.** Updated 2 December 2026 with industry news, company disclosures and share prices through 30 November. Xavier Chen reviewed the earlier snapshot on 24 November. Each screen shows how many financial figures and price sources still carry that review. Company measures differ. This is not investment advice.
 
 ## Screens
 

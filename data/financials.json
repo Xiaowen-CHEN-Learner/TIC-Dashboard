@@ -302,7 +302,7 @@
   },
 
   "itrk": {
-    "latest": {"period": "Q3 2026", "ytd_order": ["9M 2026", "H1 2026"], "organic_from": "9M 2026", "status": "confirmed", "status_text": "2026 outlook reiterated; takeover by EQT expected to complete Q4 2026 to Q1 2027"},
+    "latest": {"period": "Q3 2026", "ytd_order": ["9M 2026", "H1 2026"], "organic_from": "9M 2026", "status": "confirmed", "status_text": "2026 trading outlook reiterated. Intertek and Bidco now expect the takeover to close in Q1 2027."},
     "annual": {
       "reported": "2026-03-03",
       "columns": ["FY2021", "FY2022", "FY2023", "FY2024", "FY2025"],
@@ -402,7 +402,7 @@
   },
 
   "erf": {
-    "latest": {"period": "9M 2026", "ytd_order": ["9M 2026", "H1 2026"], "organic_from": "Q3 2026", "status": "lowered", "status_text": "Press reports 2026 organic growth is now expected below the mid-single-digit objective; margin and cash objectives kept"},
+    "latest": {"period": "9M 2026", "ytd_order": ["9M 2026", "H1 2026"], "organic_from": "Q3 2026", "status": "lowered", "status_text": "Eurofins expects organic growth to miss its mid-single-digit objective. It maintains its margin and cash flow objectives."},
     "annual": {
       "reported": "2026-01-29",
       "columns": ["FY2021", "FY2022", "FY2023", "FY2024", "FY2025"],
@@ -489,12 +489,12 @@
        ]}
     ],
     "outlook": {
-      "title": "2026 objectives", "as_of": "2026-10-21", "src": "erf_fy25",
+      "title": "2026 objectives", "as_of": "2026-10-21", "src": "erf_9m_26",
       "items": [
-        {"text": "Mid-single-digit organic growth. Press coverage of the 21 October update reports that 2026 organic growth is now expected to come in below this objective.", "change": "lowered", "src": "erf_9m_26_ii"},
+        {"text": "Eurofins expects full-year organic growth to fall short of its mid-single-digit objective.", "change": "lowered", "src": "erf_9m_26"},
         {"text": "Adjusted EBITDA margin above the 2025 level of 22.5%.", "change": "confirmed"},
         {"text": "Free cash flow to the firm to grow.", "change": "confirmed"},
-        {"text": "About EUR 250m of annualised revenues from acquisitions.", "change": "confirmed"}
+        {"text": "Completed acquisitions are expected to contribute more than EUR 250m in annualised revenue.", "change": "raised", "was": "About EUR 250m."}
       ],
       "targets": {
         "title": "2027 objectives", "src": "erf_fy25",
@@ -562,18 +562,19 @@
         {"key": "interim_dps", "label": "Interim dividend (c)", "kind": "per_share_1"}
       ],
       "periods": [
-        {"label": "H1 FY27", "end": "2026-09-30", "reported": "2026-11-23", "src": "als_h1_27_rtt",
-         "v": {"revenue": 1715, "growth": 3.4, "organic": 10.2, "profit": 332.7, "margin": 19.4, "unpat": 214.6, "net": 297.5, "eps": 42.3, "interim_dps": 23.3},
-         "extra": {"leverage": 1.5},
-         "srcs": {"revenue": "als_h1_27_kal", "organic": "als_h1_27_tip", "net": "als_h1_27_gf", "interim_dps": "als_h1_27_inv", "leverage": "als_h1_27_kal"},
-         "note": "Six months to 30 September 2026, taken from press coverage; the ASX release should replace it. Revenue grew 9.6% at constant currency. Statutory profit includes a non-cash fair-value gain of 97.2 on the existing Saudi Arabia investment. Leverage 1.5x."},
-        {"label": "H1 FY26", "end": "2025-09-30", "reported": "2025-11-18", "src": "als_h1_26",
-         "v": {"revenue": 1659.6, "growth": 13.3, "profit": 287.2, "margin": 17.3, "unpat": 178.4, "net": 141.7, "eps": 35.7, "interim_dps": 19.4},
-         "note": "Six months to 30 September 2025, as first reported. The H1 FY27 results restate the comparatives to underlying EBIT 280.5, underlying NPAT 173.6 and underlying EPS 34.8 cents."}
+        {"label": "H1 FY27", "end": "2026-09-30", "reported": "2026-11-23", "src": "als_h1_27_asx",
+         "v": {"revenue": 1715.2, "growth": 3.4, "organic": 10.2, "profit": 332.7, "margin": 19.4, "unpat": 214.6, "net": 297.5, "eps": 42.3, "interim_dps": 23.3},
+         "extra": {"leverage": 1.5, "fcf": 327.1, "netdebt": 1182.3, "roce": 21.1, "dps": 23.3},
+         "srcs": {"fcf": "als_h1_27_release", "netdebt": "als_h1_27_release", "roce": "als_h1_27_release"},
+         "note": "ALS includes a non-cash gain of A$97.2m on its existing Saudi Arabian stake in statutory profit. The company’s free cash flow measure is before capital expenditure."},
+        {"label": "H1 FY26", "end": "2025-09-30", "reported": "2025-11-18", "src": "als_h1_27_release",
+         "v": {"revenue": 1659.6, "growth": 13.3, "profit": 280.5, "margin": 16.9, "unpat": 173.6, "net": 141.7, "eps": 34.8, "interim_dps": 19.4},
+         "srcs": {"growth": "als_h1_26"},
+         "note": "The FY27 release restated the prior half’s underlying EBIT (originally A$287.2m), EBIT margin (17.3%), underlying NPAT (A$178.4m) and EPS (35.7 cents). Revenue growth uses the original FY26 release."}
       ]
     },
     "segments": [
-      {"title": "Divisions, H1 FY27 (from press coverage)", "src": "als_h1_27_inv", "total": 1715, "share_of": "revenue", "tol": 1,
+      {"title": "Divisions, H1 FY27", "src": "als_h1_27_asx", "total": 1715.2, "share_of": "revenue",
        "columns": [
          {"key": "revenue", "label": "Revenue", "kind": "money"},
          {"key": "growth", "label": "Reported growth", "kind": "pct_change"},
@@ -584,7 +585,6 @@
          {"name": "Life Sciences", "revenue": 978, "growth": -6.6, "organic": 1.8, "margin": 13.7},
          {"name": "Commodities", "revenue": 737.2, "growth": 20.4, "organic": 24.5, "margin": 31.6}
        ],
-       "srcs": ["als_h1_27_inv", "als_h1_27_sk", "als_h1_27_gf"],
        "note": "Minerals, the largest part of Commodities, grew 30.4% organically with an EBIT margin of 34.7%. Life Sciences underlying EBIT fell 12.6%."},
       {"title": "Divisions, FY26", "src": "als_fy26_news", "total": 3320.1, "share_of": "revenue",
        "columns": [
@@ -599,12 +599,12 @@
        "note": "Commodities revenue is the group total less Life Sciences. Commodities underlying EBITDA was not captured. Life Sciences underlying EBITDA margin was 22.2%."}
     ],
     "outlook": {
-      "title": "FY27 outlook (year to 31 March 2027)", "as_of": "2026-11-23", "src": "als_h1_27_gf",
+      "title": "FY27 outlook (year to 31 March 2027)", "as_of": "2026-11-23", "src": "als_h1_27_release",
       "items": [
         {"text": "Group organic revenue growth in the high single digits, with margin expansion.", "change": "raised", "was": "Mid-to-high single-digit (May 2026)"},
         {"text": "Minerals organic growth of about 20%, plus about 3% from acquisitions.", "change": "raised", "was": "13% to 15% (May 2026)"},
         {"text": "Life Sciences organic growth of about 3%.", "change": "lowered", "was": "Mid-single-digit (May 2026)"},
-        {"text": "Net underlying interest cost of A$68m to A$70m.", "change": null}
+        {"text": "Net underlying interest expense of about A$70m.", "change": null, "src": "als_h1_27_pres"}
       ],
       "targets": {
         "title": "Standing targets", "src": "als_fy26_pres",
@@ -619,7 +619,7 @@
       "FY22 revenue and profit are for continuing operations, as restated in the Annual Report 2023, which leaves out the Asset Care business. The FY22 growth rates are as first reported, with Asset Care still included.",
       "Each year is shown as it appears in the most recent release that presents it. FY25 was restated in the FY26 release when ALS changed how it treats restructuring and other items in underlying results.",
       "Underlying figures leave out restructuring, impairment and other one-off items; statutory NPAT is the audited bottom line.",
-      "H1 FY27 was released on 23 November 2026 and is taken from press coverage. Check it against the ASX release."
+      "The half-year figures and divisional results follow the Appendix 4D and results announcement lodged with the ASX on 23 November 2026."
     ]
   },
 
