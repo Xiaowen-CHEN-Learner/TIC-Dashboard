@@ -1,8 +1,8 @@
 # TIC Industry Dashboard
 
-A dashboard for managers in the testing, inspection and certification (TIC) industry. It follows seven listed companies: industry news, earnings results and earnings calls, five years of financials with the latest year-to-date figures, and two monthly indexes of their share prices.
+Which testing, inspection and certification companies changed their outlook after reporting results? I track seven listed groups here. Managers can read the industry news and earnings calls, compare five years of financials with the latest year-to-date figures, or follow the group’s shares through two monthly indexes.
 
-The dashboard is a static site built from JSON files. Every figure carries a source and an evidence label, and a check script recomputes the arithmetic before anything is built.
+Every figure has a source and an evidence label. The build checks the arithmetic before publishing the static pages from JSON.
 
 **Live site:** https://xiaowen-chen-learner.github.io/TIC-Dashboard/
 
@@ -103,4 +103,4 @@ After a company reports, follow `docs/UPDATE_PLAYBOOK.md`: add the source, add t
 
 ## Credit
 
-Maintained by the repository owner. Compiled and built with Claude.
+Xavier Chen maintains the dashboard. Claude helped compile and build it.
